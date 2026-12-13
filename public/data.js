@@ -45,7 +45,7 @@ window.SKRIV = {
         regel: 'Ändelsen -het skrivs med h: frihet.',
         hint: 'Rätt svar slutar på het.' },
       { ord: 'vänlig', ratt: 'vänlig', fel: ['vännlig', 'vänligg'],
-        regel: 'Ändelsen -lig har ett n: vänlig.',
+        regel: 'Vän skrivs med ett n, och ändelsen -lig läggs bara till: vänlig.',
         hint: 'Rätt svar har ett n efter ä.' },
       { ord: 'station', ratt: 'station', fel: ['stasion', 'statione'],
         regel: 'Ljudet i slutet av station skrivs -tion.',

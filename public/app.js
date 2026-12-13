@@ -112,8 +112,13 @@
       slots.svar.className = 'ok';
       blip(660, 0.1); sen(function () { blip(880, 0.14); }, 110);
       tala('Rätt! ' + stor(S.task.ord) + '.');
+      tala(S.task.regel);
       spår('round_done', Math.round(100 * (S.idx + 1) / lista(S.niva).length));
-      sen(nasta, 2100);
+      /* the rule is read aloud and stays until the voice is done (it went after 2.1 s, too short to read) */
+      var uppg = S.task;
+      sen(function () {
+        window.__rostNar(function () { if (S.task === uppg && S.lage === 'klar') nasta(); });
+      }, Math.max(2100, uppg.regel.length * 55));
       return;
     }
     S.fel++;
