@@ -23,7 +23,6 @@ body { display: flex; flex-direction: column; height: 100dvh; }
 /* ---------- start ---------- */
 #startskarm { position: fixed; inset: 0; overflow-y: auto; background: var(--papper); z-index: 20; }
 .startinre { max-width: 760px; margin: 0 auto; padding: 16px 20px 40px; text-align: center; }
-#startkotte svg { width: 96px; height: 112px; }
 h1 { font-size: 2.1rem; margin: 4px 0 8px; letter-spacing: -.5px; }
 .starttext { font-size: 1.05rem; line-height: 1.5; margin: 0 auto 14px; max-width: 34em; }
 .starttext.liten { color: var(--dämpad); font-size: .95rem; }
@@ -96,7 +95,6 @@ h1 { font-size: 2.1rem; margin: 4px 0 8px; letter-spacing: -.5px; }
 /* ---------- slutruta ---------- */
 #ruta { position: fixed; inset: 0; background: var(--papper); z-index: 30; display: grid; place-items: center; }
 .ruteinre { text-align: center; padding: 20px; }
-#rutaKotte svg { width: 120px; height: 140px; }
 #rutaText { font-size: 1.7rem; font-weight: 700; margin: 6px 0; }
 #rutaSiffra { font-size: 2rem; color: var(--guld); font-weight: 700; margin-bottom: 18px; }
 #rutaKnapp {

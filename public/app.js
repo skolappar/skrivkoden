@@ -4,7 +4,7 @@
 
   var P = { papper:'#FBF7EF', papper2:'#F3ECDD', bläck:'#2E2A26', accent:'#1F5F8B',
             accentLjus:'#DCE9F2', guld:'#F2B01E', grön:'#3E8E5A', röd:'#C4453C',
-            kotte:'#A9693C', kotteMörk:'#7E4B27', dämpad:'#6B645C' };
+            dämpad:'#6B645C' };
 
   var S = { niva: 1, idx: 0, stjarnor: 0, fel: 0, ljud: true, lage: 'start', task: null, kort: [] };
   var timers = [];
@@ -54,40 +54,6 @@
     return false;
   }
 
-  /* ---------------- Kotten ---------------- */
-  function kottenSVG(mood) {
-    var ögaV, ögaH, mun, armar;
-    if (mood === 'firar') {
-      ögaV = '<path d="M45 53 q7 -8 14 0" stroke="#2E2A26" stroke-width="3.4" fill="none" stroke-linecap="round"/>';
-      ögaH = '<path d="M63 53 q7 -8 14 0" stroke="#2E2A26" stroke-width="3.4" fill="none" stroke-linecap="round"/>';
-      mun = '<path d="M52 62 q9 12 18 0" stroke="#2E2A26" stroke-width="3.4" fill="none" stroke-linecap="round"/>';
-      armar = '<path d="M30 82 q-14 -14 -10 -26" stroke="#7E4B27" stroke-width="6" fill="none" stroke-linecap="round"/>' +
-              '<path d="M90 82 q14 -14 10 -26" stroke="#7E4B27" stroke-width="6" fill="none" stroke-linecap="round"/>';
-    } else if (mood === 'tanker') {
-      ögaV = '<circle cx="52" cy="52" r="7" fill="#fff"/><circle cx="55" cy="50" r="3.4" fill="#2E2A26"/>';
-      ögaH = '<circle cx="70" cy="52" r="7" fill="#fff"/><circle cx="73" cy="50" r="3.4" fill="#2E2A26"/>';
-      mun = '<path d="M55 65 h11" stroke="#2E2A26" stroke-width="3" stroke-linecap="round"/>';
-      armar = '<path d="M34 92 q-8 6 -6 14" stroke="#7E4B27" stroke-width="6" fill="none" stroke-linecap="round"/>' +
-              '<path d="M86 92 q10 -2 12 -10" stroke="#7E4B27" stroke-width="6" fill="none" stroke-linecap="round"/>';
-    } else {
-      ögaV = '<circle cx="52" cy="52" r="7.5" fill="#fff"/><circle cx="53" cy="53" r="3.6" fill="#2E2A26"/>';
-      ögaH = '<circle cx="70" cy="52" r="7.5" fill="#fff"/><circle cx="69" cy="53" r="3.6" fill="#2E2A26"/>';
-      mun = '<path d="M55 64 q6 6 12 0" stroke="#2E2A26" stroke-width="3" fill="none" stroke-linecap="round"/>';
-      armar = '<path d="M33 92 q-9 4 -10 11" stroke="#7E4B27" stroke-width="6" fill="none" stroke-linecap="round"/>' +
-              '<path d="M87 92 q9 4 10 11" stroke="#7E4B27" stroke-width="6" fill="none" stroke-linecap="round"/>';
-    }
-    return '<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
-      '<ellipse cx="60" cy="104" rx="31" ry="33" fill="' + P.kotte + '"/>' +
-      '<path d="M33 96 q27 12 54 0 M31 108 q29 13 58 0 M35 120 q25 11 50 0" stroke="' + P.kotteMörk + '" stroke-width="2.4" fill="none" opacity=".55" stroke-linecap="round"/>' +
-      armar +
-      '<circle cx="60" cy="52" r="26" fill="' + P.kotte + '"/>' +
-      '<path d="M40 34 q20 -12 40 0" stroke="' + P.kotteMörk + '" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/>' +
-      ögaV + ögaH + mun +
-      '<path d="M52 78 q8 6 16 0" stroke="' + P.kotteMörk + '" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7"/>' +
-      '</svg>';
-  }
-  document.getElementById('startkotte').innerHTML = kottenSVG('glad');
-  document.getElementById('rutaKotte').innerHTML = kottenSVG('firar');
 
   /* ---------------- spel ---------------- */
   function lista(n) { return window.SKRIV.NIVA[n]; }
